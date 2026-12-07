@@ -1,7 +1,7 @@
 const HOBBIES = [
   {
     title: "NFL Visuals",
-    href: "https://nfl.charlesbobyrne.com",
+    href: "https://football.charlesbobyrne.com",
     desc:
       "An NFL playoff predictor and season visualizer: live standings with real NFL tiebreakers, clinching scenarios, an interactive bracket, live Game Day scores, fantasy and pick'em help, and season leaders. Built with React + TypeScript on nflverse and ESPN data, refreshed automatically.",
     tags: ["React", "TypeScript", "Vite", "GitHub Actions", "Data visualization"],
