@@ -24,6 +24,7 @@ import ProjectsAI from "./pages/ProjectsAI";
 import ClashRoyaleReviewAnalysis from "./pages/ClashRoyaleReviewAnalysis";
 import MovieRecommendationSystem from "./pages/MovieRecommendationSystem";
 import InProgressProjects from "./pages/InProgressProjects";
+import Hobbies from "./pages/Hobbies";
 
 
 ReactDOM.createRoot(document.getElementById("root")).render(
@@ -58,6 +59,8 @@ ReactDOM.createRoot(document.getElementById("root")).render(
           <Route path="/projects/electrical/iot-drone-controller" element={<IoTDroneController />} />
           <Route path="/projects/electrical/custom-32-bit-processor" element={<SiscProcessor />} />
           <Route path="/projects/electrical/sisc-processor" element={<SiscProcessor />} />
+
+          <Route path="/hobbies" element={<Hobbies />} />
 
           <Route path="*" element={<NotFound />} />
         </Routes>

@@ -46,6 +46,7 @@ export default function Navbar() {
           <NavLink to="/projects" style={linkStyle}>Projects</NavLink>
           <NavLink to="/projects/ai" style={linkStyle}>AI</NavLink>
           <NavLink to="/projects/in-progress" style={linkStyle}>In Progress Projects</NavLink>
+          <NavLink to="/hobbies" style={linkStyle}>Hobbies</NavLink>
           <a className="btn" href="/resume.pdf" target="_blank" rel="noreferrer">
             Resume
           </a>
