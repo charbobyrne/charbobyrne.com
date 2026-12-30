@@ -11,6 +11,38 @@ export default function ProjectsElectrical() {
       </p>
 
       <div className="grid cols-2" style={{ marginTop: 22 }}>
+        <Link className="projectCardLink" to="/projects/morsekey">
+          <div className="card projectCard">
+            <div className="projectCardTop">
+              <h3 className="projectCardTitle">MorseKey</h3>
+              <div className="projectCardArrow" aria-hidden="true">→</div>
+            </div>
+            <div className="projectCardDesc">
+              An ESP32 Morse code system with a physical key, precisely timed LED output,
+              and a live web app for decoding, saving, and sending messages.
+            </div>
+            <div className="tagRow" aria-label="Categories">
+              <span>Full Stack</span><span>Embedded Systems</span>
+            </div>
+          </div>
+        </Link>
+
+        <Link className="projectCardLink" to="/projects/electrical/infrared-link">
+          <div className="card projectCard">
+            <div className="projectCardTop">
+              <h3 className="projectCardTitle">Infrared Transmitter and Receiver</h3>
+              <div className="projectCardArrow" aria-hidden="true">→</div>
+            </div>
+            <div className="projectCardDesc">
+              A handheld IR transmitter and analog receiver that switch a motor remotely.
+              Reached 180 ft indoors for 2nd place in the class competition.
+            </div>
+            <div className="tagRow" aria-label="Topics">
+              <span>Analog Circuits</span><span>Infrared</span>
+            </div>
+          </div>
+        </Link>
+
         <Link className="projectCardLink" to="/projects/electrical/web-connected-thermometer">
           <div className="card projectCard">
             <div className="projectCardTop">
