@@ -27,6 +27,22 @@ export default function ProjectsElectrical() {
           </div>
         </Link>
 
+        <Link className="projectCardLink" to="/projects/electrical/infrared-link">
+          <div className="card projectCard">
+            <div className="projectCardTop">
+              <h3 className="projectCardTitle">Infrared Transmitter and Receiver</h3>
+              <div className="projectCardArrow" aria-hidden="true">→</div>
+            </div>
+            <div className="projectCardDesc">
+              A handheld IR transmitter and analog receiver that switch a motor remotely.
+              Reached 180 ft indoors for 2nd place in the class competition.
+            </div>
+            <div className="tagRow" aria-label="Topics">
+              <span>Analog Circuits</span><span>Infrared</span>
+            </div>
+          </div>
+        </Link>
+
         <Link className="projectCardLink" to="/projects/electrical/web-connected-thermometer">
           <div className="card projectCard">
             <div className="projectCardTop">

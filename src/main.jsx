@@ -17,6 +17,7 @@ import CCppProjectCaseStudy from "./pages/CCppProjectCaseStudy";
 import ProjectsElectrical from "./pages/ProjectsElectrical";
 import WebThermometerProject from "./pages/WebThermometerProject";
 import EmbeddedParkingSensor from "./pages/EmbeddedParkingSensor";
+import InfraredLinkProject from "./pages/InfraredLinkProject";
 import IoTDroneController from "./pages/IoTDroneController";
 import SiscProcessor from "./pages/SiscProcessor";
 import PasswordPolicyChecker from "./pages/PasswordPolicyChecker";
@@ -63,6 +64,7 @@ ReactDOM.createRoot(document.getElementById("root")).render(
 
           <Route path="/projects/electrical" element={<ProjectsElectrical />} />
           <Route path="/projects/electrical/web-connected-thermometer" element={<WebThermometerProject />} />
+          <Route path="/projects/electrical/infrared-link" element={<InfraredLinkProject />} />
           <Route path="/projects/electrical/parking-sensor" element={<EmbeddedParkingSensor />} />
           <Route path="/projects/electrical/iot-drone-controller" element={<IoTDroneController />} />
           <Route path="/projects/electrical/custom-32-bit-processor" element={<SiscProcessor />} />
