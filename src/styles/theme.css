@@ -322,6 +322,11 @@ html {
   margin-right: auto;
 }
 
+.portraitFigure {
+  max-width: 460px;
+  margin: 0 auto;
+}
+
 .iotPipeline {
   display: flex;
   flex-wrap: wrap;

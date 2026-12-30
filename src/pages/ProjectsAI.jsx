@@ -11,6 +11,22 @@ export default function ProjectsAI() {
       </p>
 
       <div className="grid cols-2" style={{ marginTop: 22 }}>
+        <Link className="projectCardLink" to="/projects/ai/operations-ai">
+          <article className="card projectCard projectCardAi">
+            <div className="projectCardTop">
+              <h2 className="projectCardTitle">Operations AI</h2>
+              <div className="projectCardArrow">→</div>
+            </div>
+            <div className="projectCardDesc">
+              Turns messy process-time data into a checked simulation input, with Python doing the
+              math and three AI stages that suggest, explain, and critique.
+            </div>
+            <div className="tagRow" aria-label="Technologies">
+              <span>Python</span><span>Streamlit</span><span>OpenAI API</span><span>SciPy</span>
+            </div>
+          </article>
+        </Link>
+
         <Link className="projectCardLink" to="/projects/ai/play-store-review-analysis">
           <article className="card projectCard projectCardAi">
             <div className="projectCardTop">

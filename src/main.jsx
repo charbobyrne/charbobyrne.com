@@ -12,6 +12,7 @@ import ProjectsSoftware from "./pages/ProjectsSoftware";
 import ProjectsSoftwareJava from "./pages/ProjectsSoftwareJava";
 import ProjectsSoftwareCCpp from "./pages/ProjectsSoftwareCCpp";
 import ProjectsSoftwarePython from "./pages/ProjectsSoftwarePython";
+import ProjectsSoftwareFullStack from "./pages/ProjectsSoftwareFullStack";
 import CCppProjectCaseStudy from "./pages/CCppProjectCaseStudy";
 import ProjectsElectrical from "./pages/ProjectsElectrical";
 import WebThermometerProject from "./pages/WebThermometerProject";
@@ -23,6 +24,8 @@ import JavaProjectCaseStudy from "./pages/JavaProjectCaseStudy";
 import ProjectsAI from "./pages/ProjectsAI";
 import ClashRoyaleReviewAnalysis from "./pages/ClashRoyaleReviewAnalysis";
 import MovieRecommendationSystem from "./pages/MovieRecommendationSystem";
+import OperationsAI from "./pages/OperationsAI";
+import MorseKeyProject from "./pages/MorseKeyProject";
 import InProgressProjects from "./pages/InProgressProjects";
 import Hobbies from "./pages/Hobbies";
 
@@ -37,6 +40,7 @@ ReactDOM.createRoot(document.getElementById("root")).render(
           <Route path="/projects" element={<Projects />} />
           <Route path="/projects/in-progress" element={<InProgressProjects />} />
           <Route path="/projects/ai" element={<ProjectsAI />} />
+          <Route path="/projects/ai/operations-ai" element={<OperationsAI />} />
           <Route path="/projects/ai/play-store-review-analysis" element={<ClashRoyaleReviewAnalysis />} />
           <Route path="/projects/ai/movie-recommendation-system" element={<MovieRecommendationSystem />} />
           <Route
@@ -52,6 +56,10 @@ ReactDOM.createRoot(document.getElementById("root")).render(
           <Route path="/projects/software/c-cpp" element={<ProjectsSoftwareCCpp />} />
           <Route path="/projects/software/c-cpp/:projectSlug" element={<CCppProjectCaseStudy />} />
           <Route path="/projects/software/python" element={<ProjectsSoftwarePython />} />
+
+          <Route path="/projects/software/full-stack" element={<ProjectsSoftwareFullStack />} />
+
+          <Route path="/projects/morsekey" element={<MorseKeyProject />} />
 
           <Route path="/projects/electrical" element={<ProjectsElectrical />} />
           <Route path="/projects/electrical/web-connected-thermometer" element={<WebThermometerProject />} />

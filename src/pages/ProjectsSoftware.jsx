@@ -6,10 +6,20 @@ export default function ProjectsSoftware() {
       <div className="kicker">Projects</div>
       <h1 style={{ fontSize: 42, margin: "12px 0 10px" }}>Software Design</h1>
       <p className="sub">
-        Organized by language. Each project page includes a short case study and supporting artifacts.
+        Organized by language and type. Each project page includes a short case study and supporting artifacts.
       </p>
 
-      <div className="grid cols-3" style={{ marginTop: 22 }}>
+      <div className="grid cols-2" style={{ marginTop: 22 }}>
+        <Link className="projectCardLink" to="/projects/software/full-stack">
+          <div className="card projectCard">
+            <div className="projectCardTop">
+              <h3 className="projectCardTitle">Full Stack</h3>
+              <div className="projectCardArrow">→</div>
+            </div>
+            <div className="projectCardDesc">Web interfaces, backends, and databases connected to physical devices.</div>
+          </div>
+        </Link>
+
         <Link className="projectCardLink" to="/projects/software/java">
           <div className="card projectCard">
             <div className="projectCardTop">
