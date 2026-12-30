@@ -18,6 +18,7 @@ export default function InfraredLinkProject() {
 
       <div style={{ display: "flex", gap: 10, marginTop: 18, flexWrap: "wrap" }}>
         <a className="btn" href="#circuits">View Circuits</a>
+        <a className="btn" href="#schematics">View Diagrams</a>
         <a className="btn" href="#competition">View Competition Result</a>
       </div>
 
@@ -69,6 +70,33 @@ export default function InfraredLinkProject() {
             <figcaption>Receiver, with the photodetectors at one end of the board.</figcaption>
           </figure>
         </div>
+      </div>
+
+      <div id="schematics" className="card caseStudyPanel">
+        <div className="kicker">Original Circuit Diagrams</div>
+        <h2>The design we started from</h2>
+        <p className="artifactNote">
+          These diagrams show the original circuits, before the competition changes. Select a
+          diagram to open it at full size.
+        </p>
+        <figure className="artifactFigure">
+          <a href="/assets/ir-link/transmitter-schematic.svg" target="_blank" rel="noreferrer">
+            <img className="umlDiagram schematicDiagram" src="/assets/ir-link/transmitter-schematic.svg" alt="Transmitter schematic: a 9 V battery and push button power a TLC555 timer, which drives an infrared LED through a TC4428 driver and a 68 ohm resistor" />
+          </a>
+          <figcaption>Transmitter: a 555 timer drives the infrared LED through a TC4428 driver.</figcaption>
+        </figure>
+        <figure className="artifactFigure" style={{ marginTop: 22 }}>
+          <a href="/assets/ir-link/receiver-schematic.svg" target="_blank" rel="noreferrer">
+            <img className="umlDiagram schematicDiagram" src="/assets/ir-link/receiver-schematic.svg" alt="Receiver schematic: photodiode amplifier, tuned transistor amplifier, attenuator and buffer, clamp and peak detector, then a MOSFET and relay switching a 12 V motor" />
+          </a>
+          <figcaption>
+            Receiver: the two rows connect at point A. Op-amp power connections and supply
+            capacitors are not shown. *Calculated design values.
+          </figcaption>
+        </figure>
+        <p className="artifactNote" style={{ marginTop: 16 }}>
+          Redrawn from the ECE:3410 IR Link Labs design by A. Kruger, with our component values.
+        </p>
       </div>
 
       <div className="grid cols-2" style={{ marginTop: 18 }}>
