@@ -87,10 +87,10 @@ export default function InfraredLinkProject() {
         </figure>
         <figure className="artifactFigure" style={{ marginTop: 22 }}>
           <a href="/assets/ir-link/receiver-schematic.svg" target="_blank" rel="noreferrer">
-            <img className="umlDiagram schematicDiagram" src="/assets/ir-link/receiver-schematic.svg" alt="Receiver schematic: photodiode amplifier, tuned transistor amplifier, attenuator and buffer, clamp and peak detector, then a MOSFET and relay switching a 12 V motor" />
+            <img className="umlDiagram schematicDiagram" src="/assets/ir-link/receiver-schematic.svg" alt="Receiver schematic: photodiode amplifier, tuned transistor amplifier, attenuator and buffer, clamp and peak detector, then a MOSFET and relay switching a motor" />
           </a>
           <figcaption>
-            Receiver: the two rows connect at point A. Op-amp power connections and supply
+            Receiver: the two rows connect at point X. Op-amp power connections and supply
             capacitors are not shown. *Calculated design values.
           </figcaption>
         </figure>
@@ -116,7 +116,7 @@ export default function InfraredLinkProject() {
             <li>A transimpedance amplifier converts the small photodetector current into a voltage.</li>
             <li>A transistor amplifier tuned with a 33 mH inductor and 820 pF capacitor peaks near 30.6 kHz.</li>
             <li>A clamp and peak detector turn the received pulses into a steady control voltage.</li>
-            <li>A MOSFET and solid-state relay switch the 12 V motor, with a diode to absorb its kickback.</li>
+            <li>A MOSFET and solid-state relay switch the motor, with a diode to absorb its kickback.</li>
           </ul>
         </div>
       </div>
